@@ -34,7 +34,16 @@ This repository serves as a structured daily log of algorithmic and logic-buildi
 
 | Day | Date | Topic | Problem | Status | Key Takeaway |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-
+| 01 | 2026-12-22 | Positive, Negative, or Zero | Completed | Applied standard `if-elif-else` branching to classify sign and handle zero explicitly |
+| 02 | 2026-12-22 | Even or Odd | Completed | Implemented modulo (`% 2`) alongside bitwise masking (`n & 1`) with short-circuit evaluation |
+| 03 | 2026-12-22 | Divisibility by 5 | Completed | Compared modulo (`% 5`), repeated subtraction, and base-4 2-bit bitwise chunking (`n & 3`, `n >>= 2`) |
+| 04 | 2026-12-22 | Divisibility by Both 3 and 5 | Completed | Reduced compound checks to a single LCM check (`n % 15 == 0`) in O(1) time and space since 3 and 5 are coprime |
+| 05 | 2026-12-22 | Leap Year Check | Completed | Combined Gregorian divisibility rules (`% 4`, `% 100`, `% 400`) using short-circuit evaluation |
+| 06 | 2026-12-22 | Larger of Two Numbers | Completed | Implemented ternary comparison and an `abs()`-based mathematical formula, both running in O(1) time and space |
+| 07 | 2026-12-22 | Largest of Three Numbers | Completed | Compared nested ternary expressions against a two-step `abs()` mathematical formula in O(1) time and space |
+| 08 | 2026-12-22 | Temperature Range Classification | Completed | Used chained range conditions (`15 <= temp <= 30`) to classify inputs into Cold, Warm, and Hot |
+| 09 | 2026-12-22 | Vowel or Consonant Check | Completed | Implemented character classification to distinguish vowels from consonants |
+| 10 | 2026-12-22 | Character Type Classification | Completed | Categorized characters into uppercase, lowercase, digit, or special character |
 
 **Status Indicators:** `Completed` | `In Progress` | `Needs Review`
 
