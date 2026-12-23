@@ -44,6 +44,16 @@ This repository serves as a structured daily log of algorithmic and logic-buildi
 | 01 | 2026-12-22 | 1 | 1 | 8 | Simple Conditions | Temperature Range Classification | Completed | Used chained range conditions (`15 <= temp <= 30`) to classify inputs into Cold, Warm, and Hot |
 | 01 | 2026-12-22 | 1 | 1 | 9 | Simple Conditions | Vowel or Consonant Check | Completed | Implemented character classification to distinguish vowels from consonants |
 | 01 | 2026-12-22 | 1 | 1 | 10 | Simple Conditions | Character Type Classification | Completed | Categorized characters into uppercase, lowercase, digit, or special character |
+| 02 | 2026-12-23 | 1 | 2 | 1 | Nested If & Multiple Conditions | Valid Triangle Check | Completed | Applied the Triangle Inequality Theorem and optimized to a single check (`a + b + c > 2 * max(a, b, c)`) with positive-side validation |
+| 02 | 2026-12-23 | 1 | 2 | 2 | Nested If & Multiple Conditions | Triangle Type Classification | Completed | Combined validity guards with chained equality checks to classify Equilateral, Isosceles, and Scalene triangles |
+| 02 | 2026-12-23 | 1 | 2 | 3 | Nested If & Multiple Conditions | Marks to Grade Mapping | Completed | Compared `if-elif-else` range checks against an O(1) string lookup table (`"FFFFFFDCBAA"[int(marks) // 10]`) |
+| 02 | 2026-12-23 | 1 | 2 | 4 | Nested If & Multiple Conditions | Multiple of Another Number | Completed | Checked bidirectional divisibility (`a % b == 0 or b % a == 0`) with explicit zero guards to prevent `ZeroDivisionError` |
+| 02 | 2026-12-23 | 1 | 2 | 5 | Nested If & Multiple Conditions | Time of Day Greeting | Completed | Mapped 24-hour inputs (0–23) to greetings using ordered threshold checks and range validation |
+| 02 | 2026-12-23 | 1 | 2 | 6 | Nested If & Multiple Conditions | Voting Eligibility | Completed | Validated non-negative age inputs before evaluating the 18+ eligibility threshold |
+| 02 | 2026-12-23 | 1 | 2 | 7 | Nested If & Multiple Conditions | Even/Odd Pair Check | Completed | Used nested ternary conditions to classify two integers as both even, both odd, or mixed |
+| 02 | 2026-12-23 | 1 | 2 | 8 | Nested If & Multiple Conditions | Alphabet Half Check (`a`–`m` / `n`–`z`) | Completed | Enforced single-character validation and manual ASCII case conversion (`ord(ch) + 32`) before range checks |
+| 02 | 2026-12-23 | 1 | 2 | 9 | Nested If & Multiple Conditions | Day Name Lookup | Completed | Replaced multi-branch conditionals with an immutable tuple lookup indexed via `day - 1` |
+| 02 | 2026-12-23 | 1 | 2 | 10 | Nested If & Multiple Conditions | Days in a Month | Completed | Mapped month numbers (1–12) to their respective day counts (ignoring leap years) |
 
 **Status Indicators:** `Completed` | `In Progress` | `Needs Review`
 
