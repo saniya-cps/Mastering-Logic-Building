@@ -54,6 +54,16 @@ This repository serves as a structured daily log of algorithmic and logic-buildi
 | 02 | 2026-12-23 | 1 | 2 | 8 | Nested If & Multiple Conditions | Alphabet Half Check (`a`–`m` / `n`–`z`) | Completed | Enforced single-character validation and manual ASCII case conversion (`ord(ch) + 32`) before range checks |
 | 02 | 2026-12-23 | 1 | 2 | 9 | Nested If & Multiple Conditions | Day Name Lookup | Completed | Replaced multi-branch conditionals with an immutable tuple lookup indexed via `day - 1` |
 | 02 | 2026-12-23 | 1 | 2 | 10 | Nested If & Multiple Conditions | Days in a Month | Completed | Mapped month numbers (1–12) to their respective day counts (ignoring leap years) |
+| 03 | 2026-12-25 | 1 | 3 | 1 | Math and Number Logic | Distinct Digits in a 3-Digit Number | Completed | Used nested digit-extraction loops (`% 10`, `//= 10`) with `abs()` and 3-digit range validation to verify uniqueness in O(1) extra space |
+| 03 | 2026-12-25 | 1 | 3 | 2 | Math and Number Logic | Middle Digit Comparison | Completed | Extracted hundreds, tens, and units digits via floor division and modulo, then classified the middle digit using chained ternary conditions |
+| 03 | 2026-12-25 | 1 | 3 | 3 | Math and Number Logic | First and Last Digit Equality (4-Digit) | Completed | Isolated the first (`n // 1000`) and last (`n % 10`) digits after validating the 4-digit range |
+| 03 | 2026-12-25 | 1 | 3 | 4 | Math and Number Logic | Digit Count Classification | Completed | Counted digits with a `while n > 0` loop and added an explicit `n == 0` guard so zero is correctly classified as single-digit |
+| 03 | 2026-12-25 | 1 | 3 | 5 | Math and Number Logic | Multiple of 7 or Ends with 7 | Completed | Combined divisibility (`n % 7 == 0`) with last-digit extraction (`n % 10 == 7`) in O(1) time |
+| 03 | 2026-12-25 | 1 | 3 | 6 | Math and Number Logic | Coordinate Quadrant Determination | Completed | Handled origin and axis edge cases (`x == 0` or `y == 0`) first before branching on coordinate signs for Quadrants I–IV |
+| 03 | 2026-12-25 | 1 | 3 | 7 | Math and Number Logic | Currency Note Divisibility (2000, 500, 100) | Completed | Applied sequential divisibility checks across 2000, 500, and 100 currency denominations |
+| 03 | 2026-12-25 | 1 | 3 | 8 | Math and Number Logic | Three-Digit Range Check (`[100, 999]`) | Completed | Compared direct chained bounds (`100 <= n <= 999`) against a digit-counting loop (`count == 3`) |
+| 03 | 2026-12-25 | 1 | 3 | 9 | Math and Number Logic | Third Angle of a Triangle | Completed | Computed the remaining interior angle using the triangle angle-sum property (`180 - (a + b)`) |
+| 03 | 2026-12-25 | 1 | 3 | 10 | Math and Number Logic | Perfect Square Check (No `sqrt`) | Completed | Verified whether an integer is a perfect square without using the built-in square root function |
 
 **Status Indicators:** `Completed` | `In Progress` | `Needs Review`
 
