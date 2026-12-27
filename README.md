@@ -65,6 +65,17 @@ This repository serves as a structured daily log of algorithmic and logic-buildi
 | 03 | 2026-12-25 | 1 | 3 | 9 | Math and Number Logic | Third Angle of a Triangle | Completed | Computed the remaining interior angle using the triangle angle-sum property (`180 - (a + b)`) |
 | 03 | 2026-12-25 | 1 | 3 | 10 | Math and Number Logic | Perfect Square Check (No `sqrt`) | Completed | Verified whether an integer is a perfect square without using the built-in square root function |
 | 04 | 2026-12-26 | 1 | 1–3 | All (1–30) | Revision & Consolidation | Comprehensive Review of Phase 1 (Levels 1–3) | Completed | Reviewed conditional branching, nested logic, edge-case handling, and mathematical/bitwise optimizations across all 30 problems |
+| 05 | 2026-12-27 | 1 | 3 | Bonus | Math and Number Logic | Reverse a Number (No String Conversion) | Completed | Reversed integers mathematically in a `while n > 0` loop using `rev = rev * 10 + n % 10` and `n //= 10` |
+| 05 | 2026-12-27 | 1 | 4 | 1 | Logic Operators & Compound Statements | Character Type Check (Letter, Digit, or Neither) | Completed | Enforced single-character input validation and classified characters using compound ASCII range comparisons |
+| 05 | 2026-12-27 | 1 | 4 | 2 | Logic Operators & Compound Statements | FizzBuzz Classification | Completed | Ordered the compound divisibility check (`% 3 == 0 and % 5 == 0`) first in a chained ternary expression |
+| 05 | 2026-12-27 | 1 | 4 | 3 | Logic Operators & Compound Statements | Median of Three Numbers | Completed | Compared compound range conditionals against an O(1) arithmetic formula (`a + b + c - min - max`) |
+| 05 | 2026-12-27 | 1 | 4 | 4 | Logic Operators & Compound Statements | 24-Hour Time to AM/PM | Completed | Validated hour (`0–23`) and minute (`0–59`) bounds before branching on `hours < 12` |
+| 05 | 2026-12-27 | 1 | 4 | 5 | Logic Operators & Compound Statements | Tax Eligibility Check | Completed | Evaluated dual threshold conditions (`age > 18 and income > 500000`) with a concise ternary expression |
+| 05 | 2026-12-27 | 1 | 4 | 6 | Logic Operators & Compound Statements | Positive Pair with Sum Less Than 100 | Completed | Combined positivity checks and sum constraints using compound logical `and` operators |
+| 05 | 2026-12-27 | 1 | 4 | 7 | Logic Operators & Compound Statements | Single Digit to Word | Completed | Validated `0–9` range and mapped digits to words via an O(1) immutable tuple lookup |
+| 05 | 2026-12-27 | 1 | 4 | 8 | Logic Operators & Compound Statements | Weekday or Weekend Check | Completed | Validated day numbers (`1–7`) and used a chained range check (`1 <= day <= 5`) to separate weekdays from weekends |
+| 05 | 2026-12-27 | 1 | 4 | 9 | Logic Operators & Compound Statements | Slab-Based Electricity Bill Calculator | Completed | Implemented progressive tiered pricing across unit slabs with negative-input validation and formatted currency output |
+| 05 | 2026-12-27 | 1 | 4 | 10 | Logic Operators & Compound Statements | Password Strength Validation | Completed | Built basic validation with `any()`, strong validation with early short-circuiting, and a 4-bit bitmask (`|=`, `mask == 15`) to pack boolean flags into a single integer |
 
 **Status Indicators:** `Completed` | `In Progress` | `Needs Review`
 
